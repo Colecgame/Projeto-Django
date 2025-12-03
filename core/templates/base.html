@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Meu Site{% endblock %}</title>
+
+    <!-- Onde o CSS será carregado -->
+    {% block css %}{% endblock %}
+</head>
+
+<body>
+
+    <!-- Cabeçalho do site -->
+    <header>
+        <h2>Logo / Menu / Cabeçalho (iremos estilizar depois)</h2>
+    </header>
+
+    <!-- Conteúdo das páginas -->
+    <main>
+        {% block content %}
+        <!-- As páginas irão inserir conteúdo aqui -->
+        {% endblock %}
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>Rodapé do site (iremos estilizar depois)</p>
+    </footer>
+
+    <!-- Scripts JS -->
+    {% block js %}{% endblock %}
+
+</body>
+</html>
