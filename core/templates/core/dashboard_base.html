@@ -1,0 +1,53 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Painel - CapX Credi{% endblock %}</title>
+
+  <link rel="stylesheet" href="{% static 'core/css/dashboard.css' %}">
+  {% block css %}{% endblock %}
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">🛡️</div>
+        <div class="brand-text">
+          <div class="brand-title">CapX Credi</div>
+          <div class="brand-sub">Sistema de Gestão</div>
+        </div>
+      </div>
+
+      <nav class="menu">
+        <a class="menu-item" href="{% url 'painel_home' %}">Home</a>
+        <a class="menu-item" href="{% url 'painel_limpa_nome' %}">Limpa Nome</a>
+        <a class="menu-item" href="{% url 'painel_manual' %}">Manual do Parceiro</a>
+        <a class="menu-item" href="{% url 'painel_cadastros' %}">Meus Cadastros</a>
+        <a class="menu-item" href="{% url 'painel_documentos' %}">Documentos de Apoio</a>
+        <a class="menu-item" href="{% url 'painel_contrato' %}">Contrato de Parceria</a>
+        <a class="menu-item" href="{% url 'painel_juridico' %}">Jurídico</a>
+        <a class="menu-item" href="{% url 'painel_financeiro' %}">Financeiro</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a class="menu-item small" href="{% url 'painel_perfil' %}">Meu Perfil</a>
+        <a class="menu-item small" href="{% url 'painel_logout' %}">Sair</a>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <h2>{% block page_title %}{% endblock %}</h2>
+      </header>
+
+      <section class="page">
+        {% block content %}{% endblock %}
+      </section>
+    </main>
+  </div>
+
+  {% block js %}{% endblock %}
+</body>
+</html>

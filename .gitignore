@@ -1,0 +1,33 @@
+# Ambiente virtual
+venv/
+.env
+
+# Arquivos de banco de dados local
+db.sqlite3
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+
+# Configurações sensíveis
+*.env
+.env.*
+.envrc
+secret.json
+
+# Arquivos de configuração do sistema
+.DS_Store
+Thumbs.db
+
+# Pastas do Django
+staticfiles/
+media/
+
+# Migrations (se não desejar subir todas)
+*/migrations/__pycache__/
+*/migrations/*.py
+!*/migrations/__init__.py
